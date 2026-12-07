@@ -171,22 +171,22 @@ footer{text-align:center;padding:4px 20px 48px;font-size:15px}
 
   function withTimeout(p,ms){return Promise.race([p,new Promise(function(_,rej){setTimeout(function(){rej(new Error("timeout"))},ms)})])}
 
-  var EMAIL="lebol2337@gmail.com";
+  var KEY="6f73eb8c-69a2-481c-9734-c7a0ad22a4d0";
   async function save(rec){
-    var body={name:rec.name,
+    var body={access_key:KEY,
+      subject:"RSVP: "+rec.name+" - "+labels[rec.status],
+      from_name:"Birthday RSVP",
+      name:rec.name,
       answer:labels[rec.status],
       food_notes:rec.diet||"(none)",
       note:rec.note||"(none)",
-      sent_at:rec.at,
-      _subject:"RSVP: "+rec.name+" - "+labels[rec.status],
-      _template:"table",
-      _captcha:"false"};
-    var res=await withTimeout(fetch("https://formsubmit.co/ajax/"+EMAIL,{
+      sent_at:rec.at};
+    var res=await withTimeout(fetch("https://api.web3forms.com/submit",{
       method:"POST",
       headers:{"Content-Type":"application/json","Accept":"application/json"},
       body:JSON.stringify(body)}),15000);
     var out=await res.json();
-    if(!(out&&(out.success===true||out.success==="true"))) throw new Error("not sent");
+    if(!(out&&out.success===true)) throw new Error("not sent");
   }
 
   function buildMsg(r){
