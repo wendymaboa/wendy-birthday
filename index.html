@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wendy turns 23 · RSVP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Design plan: flat primary colours, thick black outlines, lots of white. Hopping bunny. */
+:root{--ink:#4a4350;--paper:#fffdf7;--orange:#ee9f86;--yellow:#fbe6a6;--blue:#a9c1ec;--green:#a9d9bb;--pink:#f6c9d3;--line:3px}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Fredoka",ui-rounded,"Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.45;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+body{overflow-x:hidden}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<style>
+.hero{text-align:center;padding:40px 0 24px}
+.stage{position:relative;width:min(960px,100vw);left:50%;transform:translateX(-50%)}
+.hopstage{position:relative;height:clamp(190px,30vw,262px);overflow:hidden}
+.runner{position:absolute;bottom:0;left:0;width:clamp(207px,32.9vw,280px);aspect-ratio:280/246;will-change:transform}
+.runner.small{width:clamp(130px,21vw,176px)}
+.runner img{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.runner img.on{opacity:1}
+
+.fl{position:absolute;font-size:22px;line-height:1;color:#f4a9b8;pointer-events:none;animation:flt 4s ease-in-out infinite}
+.f1{left:-3%;top:6%}.f2{right:-2%;top:0;color:#8fb4ff;animation-delay:-1.3s}.f3{left:42%;top:-12%;font-size:16px;animation-delay:-2.2s}.f4{right:8%;bottom:-4%;font-size:18px;animation-delay:-3s}.f5{left:8%;bottom:-2%;font-size:16px;color:#ffd23f;animation-delay:-.7s}
+@keyframes flt{0%,100%{transform:translateY(0) rotate(-8deg);opacity:.95}50%{transform:translateY(-10px) rotate(8deg);opacity:.5}}
+.flame{transform-origin:80px 100px;animation:flick 2.4s ease-in-out infinite}
+@keyframes flick{0%,100%{transform:scale(1,1) rotate(0)}30%{transform:scale(.96,1.05) rotate(-2deg)}60%{transform:scale(1.03,.97) rotate(2deg)}}
+.hero .small{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-top:14px}
+.hero h1{font-size:clamp(44px,12vw,72px);line-height:1;font-weight:700;margin-top:8px}
+.hero h1 span{color:var(--orange)}
+.hero .sub{margin-top:14px;font-size:20px}
+.count{display:inline-block;margin-top:20px;padding:6px 18px;border:var(--line) solid var(--ink);border-radius:999px;background:var(--yellow);font-weight:600}
+</style>
+<header class="hero wrap">
+  <div class="stage" role="img" aria-label="Two little bunnies leaping">
+    <div class="hopstage" role="img" aria-label="A little bunny hopping across">
+      <div class="runner r1"><img src="frame1.png" alt=""><img src="frame2.png" alt=""><img src="frame3.png" alt=""><img src="frame4.png" alt=""><img src="frame5.png" alt=""></div>
+    </div>
+    <span class="fl f1" aria-hidden="true">♡</span><span class="fl f2" aria-hidden="true">✿</span><span class="fl f3" aria-hidden="true">✧</span><span class="fl f4" aria-hidden="true">♡</span><span class="fl f5" aria-hidden="true">✦</span>
+  </div>
+  <p class="small">You are invited to</p>
+  <h1>Wendy turns <span>23</span></h1>
+  <p class="sub">A small, cosy birthday get-together.</p>
+  <div class="count" id="count" hidden></div>
+</header>
+
+<!-- DETAILS -->
+<style>
+.cards{display:grid;gap:16px;padding:8px 0 24px}
+.card{border:var(--line) solid var(--ink);border-radius:26px;padding:18px 22px;display:flex;gap:16px;align-items:center}
+.card .dot{flex:none;width:46px;height:46px;border:var(--line) solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--paper);font-weight:700;font-size:20px}
+.card h3{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.card p{font-size:21px;font-weight:600;line-height:1.25;margin-top:2px}
+.card p small{display:block;font-size:16px;font-weight:400;margin-top:2px}
+.maplink{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.c1{background:var(--yellow);transform:rotate(-.8deg)}.c2{background:#dbe6fa;transform:rotate(.8deg)}.c3{background:#d9efe0;transform:rotate(-.6deg)}
+</style>
+<main class="wrap">
+  <section class="cards" aria-label="Party details">
+    <div class="card c1"><div class="dot">16</div><div><h3>When</h3><p>Saturday, 16 January 2027<small>Exact time coming soon</small></p></div></div>
+    <div class="card c2"><div class="dot">★</div><div><h3>Where</h3><p>BigTree Midrand<small>42 Allan Road, Glen Austin, Midrand &middot; <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Big+Tree+Midrand+42+Allan+Road+Glen+Austin" target="_blank" rel="noopener">open in Maps</a></small></p></div></div>
+    <div class="card c3"><div class="dot">✿</div><div><h3>What</h3><p>Cake and good company<small>There may be a little painting too, so wear something you don't mind getting messy.</small></p></div></div>
+  </section>
+
+  <!-- RSVP -->
+  <style>
+  .rsvp{border:var(--line) solid var(--ink);border-radius:30px;padding:26px 22px 28px;background:#fff;margin-bottom:28px;outline:2px dashed var(--pink);outline-offset:-14px}
+  .rsvp h2{font-size:30px;font-weight:700}
+  .rsvp .by{margin-top:4px;font-size:16px}
+  label.f{display:block;margin-top:20px;font-weight:600;font-size:16px}
+  input[type=text],textarea{width:100%;margin-top:6px;padding:12px 16px;font:inherit;color:var(--ink);background:var(--paper);border:var(--line) solid var(--ink);border-radius:18px;outline:none}
+  textarea{min-height:84px;resize:vertical}
+  input[type=text]:focus,textarea:focus{box-shadow:0 0 0 4px var(--yellow)}
+  fieldset{border:0;padding:0;margin:20px 0 0}
+  legend{font-weight:600;font-size:16px;padding:0}
+  .opts{display:grid;gap:10px;margin-top:8px}
+  .opt{position:relative}
+  .opt input{position:absolute;opacity:0;inset:0;cursor:pointer;width:100%;height:100%;margin:0}
+  .opt span{display:block;padding:12px 18px;border:var(--line) solid var(--ink);border-radius:999px;font-weight:600;background:var(--paper);text-align:center}
+  .opt input:checked + span.y{background:var(--green)}
+  .opt input:checked + span.m{background:var(--yellow)}
+  .opt input:checked + span.n{background:var(--orange)}
+  .opt input:focus-visible + span{box-shadow:0 0 0 4px var(--blue)}
+  button{font:inherit;font-weight:700;cursor:pointer;color:var(--ink);background:var(--blue);border:var(--line) solid var(--ink);border-radius:999px;padding:13px 28px;margin-top:24px;width:100%;font-size:20px}
+  button:hover{background:#97b3e6}
+  button.ghost{background:var(--paper);color:var(--ink);margin-top:12px;font-size:17px;padding:10px 20px}
+  button.ghost:hover{background:var(--yellow)}
+  button:disabled{opacity:.6;cursor:default}
+  .err{margin-top:14px;font-weight:500;color:#b04a5a;min-height:1.2em;font-size:16px}
+  .done{text-align:center}
+  .done img{width:200px;height:auto;display:block;margin:0 auto}
+  .done h2{margin-top:10px}
+  .done p{margin-top:8px}
+  .fallback{margin-top:18px;padding:14px 16px;border:var(--line) dashed var(--ink);border-radius:18px;font-size:16px;text-align:left}
+  .fallback pre{white-space:pre-wrap;font:inherit;margin:8px 0 0;background:var(--paper);padding:10px 12px;border-radius:12px}
+  </style>
+  <section class="rsvp" id="rsvpBox" aria-labelledby="rsvpTitle">
+    <form id="form" novalidate>
+      <h2 id="rsvpTitle">Will you come?</h2>
+      <p class="by">Please reply by <strong>5 January</strong>. Your answer goes only to Wendy.</p>
+
+      <label class="f" for="name">Your name</label>
+      <input type="text" id="name" maxlength="60" autocomplete="name">
+
+      <fieldset>
+        <legend>Are you coming?</legend>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="status" value="yes"><span class="y">Yes, I'll be there!</span></label>
+          <label class="opt"><input type="radio" name="status" value="maybe"><span class="m">Maybe, I'll confirm soon</span></label>
+          <label class="opt"><input type="radio" name="status" value="no"><span class="n">Sorry, I can't make it</span></label>
+        </div>
+      </fieldset>
+
+      <label class="f" for="diet">Allergies or food preferences <span style="font-weight:400">(optional)</span></label>
+      <input type="text" id="diet" maxlength="120" placeholder="e.g. vegetarian, no nuts">
+
+      <label class="f" for="note">A note for Wendy <span style="font-weight:400">(optional)</span></label>
+      <textarea id="note" maxlength="300" placeholder="Anything you'd like to say"></textarea>
+
+      <div class="err" id="err" role="alert"></div>
+      <button type="submit" id="send">Send my RSVP</button>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <img id="doneImg" src="frame5.png" alt="">
+      <h2 id="doneTitle">Thank you!</h2>
+      <p id="doneText"></p>
+      <div class="fallback" id="fallback" hidden>
+        <strong>I couldn't save it online.</strong> Please copy this and send it to Wendy on WhatsApp:
+        <pre id="msg"></pre>
+        <button type="button" class="ghost" id="copy">Copy message</button>
+      </div>
+      <button type="button" class="ghost" id="edit">Change my answer</button>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<style>
+footer{text-align:center;padding:4px 20px 48px;font-size:15px}
+.stripe{display:flex;height:14px;border-top:var(--line) solid var(--ink)}
+.stripe i{flex:1}
+</style>
+<div class="stripe" aria-hidden="true"><i style="background:var(--orange)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i><i style="background:var(--blue)"></i></div>
+<footer><p>Made with love and a bit of glitter.</p></footer>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+
+  // Countdown to the party (16 Jan 2027, 18:00 South Africa time)
+  var target=new Date("2027-01-16T18:00:00+02:00").getTime();
+  var days=Math.ceil((target-Date.now())/86400000);
+  var c=$("count");
+  if(days>1){c.textContent=days+" sleeps to go";c.hidden=false}
+  else if(days===1){c.textContent="Tomorrow!";c.hidden=false}
+  else if(days===0){c.textContent="It's today!";c.hidden=false}
+
+  var labels={yes:"Yes, I'll be there",maybe:"Maybe, I'll confirm soon",no:"Sorry, I can't make it"};
+  var last=null;
+
+  function withTimeout(p,ms){return Promise.race([p,new Promise(function(_,rej){setTimeout(function(){rej(new Error("timeout"))},ms)})])}
+
+  var EMAIL="lebol2337@gmail.com";
+  async function save(rec){
+    var body={name:rec.name,
+      answer:labels[rec.status],
+      food_notes:rec.diet||"(none)",
+      note:rec.note||"(none)",
+      sent_at:rec.at,
+      _subject:"RSVP: "+rec.name+" - "+labels[rec.status],
+      _template:"table",
+      _captcha:"false"};
+    var res=await withTimeout(fetch("https://formsubmit.co/ajax/"+EMAIL,{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify(body)}),15000);
+    var out=await res.json();
+    if(!(out&&(out.success===true||out.success==="true"))) throw new Error("not sent");
+  }
+
+  function buildMsg(r){
+    var s="Hi Wendy! RSVP for your birthday party on 16 Jan: "+labels[r.status]+". Name: "+r.name+".";
+    if(r.diet) s+=" Food notes: "+r.diet+".";
+    if(r.note) s+=" "+r.note;
+    return s;
+  }
+
+  function showDone(r,saved){
+    $("form").hidden=true;$("done").hidden=false;
+    var di=$("doneImg");
+    if(r.status==="yes"){di.src="party.png";di.alt="A smiling little creature in a party hat holding a birthday cake";di.style.width="220px"}
+    else if(r.status==="no"){di.src="sad.png";di.alt="A little creature crying";di.style.width="200px"}
+    else{di.src="maybe.png";di.alt="A little creature with a big hopeful smile";di.style.width="220px"}
+    var t=$("doneTitle"),p=$("doneText");
+    if(r.status==="yes"){t.textContent="Yay, see you there!";p.textContent="Thank you, "+r.name+". Wendy can't wait to celebrate with you."}
+    else if(r.status==="maybe"){t.textContent="Got it, fingers crossed!";p.textContent="Thank you, "+r.name+". Please let Wendy know when you can by 5 January."}
+    else{t.textContent="We'll miss you!";p.textContent="Thank you for letting Wendy know, "+r.name+"."}
+    var fb=$("fallback");
+    fb.hidden=saved;
+    if(!saved) $("msg").textContent=buildMsg(r);
+    last=r;
+  }
+
+  $("form").addEventListener("submit",async function(e){
+    e.preventDefault();
+    var name=$("name").value.trim();
+    var sel=document.querySelector('input[name="status"]:checked');
+    var err=$("err");err.textContent="";
+    if(!name){err.textContent="Please add your name.";$("name").focus();return}
+    if(!sel){err.textContent="Please choose one of the answers.";return}
+    var rec={name:name,status:sel.value,diet:$("diet").value.trim(),note:$("note").value.trim(),at:new Date().toISOString()};
+    var btn=$("send");btn.disabled=true;btn.textContent="Sending...";
+    var ok=true;
+    try{await save(rec)}catch(x){ok=false}
+    btn.disabled=false;btn.textContent="Send my RSVP";
+    showDone(rec,ok);
+  });
+
+  $("copy").addEventListener("click",async function(){
+    var b=$("copy");
+    try{await navigator.clipboard.writeText($("msg").textContent);b.textContent="Copied!"}
+    catch(x){b.textContent="Select the text above and copy it"}
+  });
+
+  $("edit").addEventListener("click",function(){
+    $("done").hidden=true;$("form").hidden=false;
+    if(last){
+      $("name").value=last.name;$("diet").value=last.diet;$("note").value=last.note;
+      var r=document.querySelector('input[name="status"][value="'+last.status+'"]');if(r) r.checked=true;
+    }
+  });
+})();
+</script>
+<script>
+(function(){
+  var stage=document.querySelector(".hopstage");
+  if(!stage) return;
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var el=stage.querySelector(".runner"), imgs=el.querySelectorAll("img");
+  var cur=-1;
+  function show(k){ if(cur===k) return; if(cur>=0) imgs[cur].className=""; imgs[k].className="on"; cur=k; }
+  function frameOf(ph){ return ph<.14?0:ph<.28?1:ph<.56?2:ph<.74?3:4; }
+  function ease(t){ t=Math.max(0,Math.min(1,t)); return t*t*(3-2*t); }
+  function pf(ph){ return ph<.14?0:ph>.74?1:ease((ph-.14)/.6); }
+  var T=1.5;
+  if(reduce){ show(4); el.style.transform="translateX("+(stage.clientWidth/2-el.offsetWidth/2)+"px)"; return; }
+  var x=-el.offsetWidth*1.1, ph=0, last=performance.now();
+  function tick(now){
+    var dt=Math.min(0.05,(now-last)/1000); last=now;
+    var W=stage.clientWidth, bw=el.offsetWidth, D=bw*0.78;
+    var np=ph+dt/T;
+    if(np>=1){ x+=D*(1-pf(ph)); ph=0; }
+    else { x+=D*(pf(np)-pf(ph)); ph=np; }
+    if(x>W+10){ x=-bw*1.1; ph=0; }
+    show(frameOf(ph));
+    el.style.transform="translateX("+x.toFixed(1)+"px)";
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+<script>["party.png","maybe.png","sad.png","frame5.png"].forEach(function(u){var i=new Image();i.src=u;});</script>
+</body>
+</html>
